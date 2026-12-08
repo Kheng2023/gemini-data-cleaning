@@ -1,0 +1,12 @@
+# Colab / local run outputs
+results.jsonl
+failed.jsonl
+usage.jsonl
+cleaned.csv
+needs_review.csv
+
+# Source deck: contains speaker notes
+*.pptx
+
+.ipynb_checkpoints/
+.DS_Store
